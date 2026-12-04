@@ -4,6 +4,22 @@ Here's a list of informational posts and local ephemera from the Physics Departm
 This is not official [Winona State University](https://www.winona.edu/) communication, 
 just a mirror of what shows up at that site.
 
+## 2026-December-04
+The students put pretty lights up on many of the trees and light poles around campus.  If you take pictures of the lights with your cellphone, you can see that the lights are probably LED's that are driven by oscillating (AC) electrical currents.  
+
+I've never seen a pulse of light across a string of lights before.  Is this real, or is it an artifact of the way my phone takes pictures?  
+
+Hope you are having a fun December!  Happy finals!
+![Looks like a wave moving through the purple LED's to me!](2026-12-04a.jpg)
+![An LED snowball?](2026-12-04b.jpg)
+![Way more purple than this in person!](2026-12-04c.jpg)
+![A very purple LED](2026-12-04d.jpg)
+![Slow motion video of a flashing LED](2026-12-04e.mp4)
+
+## 2026-November-21
+We had fun with some intro electricity activities in Physics 180 on Friday!
+![One student's after-class summary!](2026-11-21.jpg)
+
 ## 2026-November-14
 It's a beautiful blue sky day today, and the clear sky is probably part of why it was so cold this morning - no atmospheric blanket of clouds to hold the radiation in.  All the tomatoes in my greenhouse finally froze out.  December21-November14 = about 37 days until the shortest day of the year.  
 
