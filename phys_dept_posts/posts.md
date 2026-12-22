@@ -4,6 +4,14 @@ Here's a list of informational posts and local ephemera from the Physics Departm
 This is not official [Winona State University](https://www.winona.edu/) communication, 
 just a mirror of what shows up at that site.
 
+## 2026-December-22
+My grandpa once told me stories about his (childhood) Christmas tree, decorated with lit candles on Christmas Eve.  He grew up in a wood farmhouse in the country near Mille Lacs lake.  There was no fire department nearby, and his dad stood right next to the tree with a bucket of water while everyone else sang carols!  
+
+Christmas Lights were invented in the 1880's, but my grandpa's farmhouse was still non-electric in the 1930's.  Here's a related history: one of Thomas Edison's sales engineers came up with the idea of a string of holiday lights in the 1880's.  In today's prices, 100 bulbs cost about $350, so it was probably worth your time to be a Griswold and check every bulb individually when the string wouldn't light!  
+
+[https://www.smithsonianmag.com/history/untangling-history-christmas-lights-180961140](https://www.smithsonianmag.com/history/untangling-history-christmas-lights-180961140) 
+
+
 ## 2026-December-04
 The students put pretty lights up on many of the trees and light poles around campus.  If you take pictures of the lights with your cellphone, you can see that the lights are probably LED's that are driven by oscillating (AC) electrical currents.  
 
