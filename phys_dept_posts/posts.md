@@ -4,6 +4,21 @@ Here's a list of informational posts and local ephemera from the Physics Departm
 This is not official [Winona State University](https://www.winona.edu/) communication, 
 just a mirror of what shows up at that site.
 
+## 2026-December-23
+While shopping for a White Elephant gift today at Goodwill, I found a book on Microwave cooking that was written by a pretty serious food scientist in the early 1980s.
+In the first few pages of the book, she describes how to measure the power output of your microwave.  The procedure is to heat 1L of water in your microwave for 2 minutes.  Measure the temperature of the water before and after and multiply the temperature increase by 35 if you're measuring in Celsius.  
+
+I followed these directions (sorry about the spaghetti splatter!) and saw an average temperature increase of about 18 Celsius over two minutes of microwaving. Surprisingly this means my 1000W (Labeled) microwave only pushes 632W into the water!
+
+Where does 35 come from?  A gram of water has a specific heat capacity of about 4.2 Joules/Celsius, and the unit conversions involving grams, joules, minutes, seconds, and Watts throws out a 35 (Watts/ Celsius increase for 1L water over two minutes...)
+Fun measurement to do at home if you have a digital thermometer. 
+![A dirty microwave and a digital thermometer measuring temperature in Celsius](2026-12-23a.jpg)
+![Power test instructions](2026-12-23b.jpg)
+![UL sticker showing 1000W power output](2026-12-23c.jpg)
+![Microwave cookbook](2026-12-23d.jpg)
+![Background on power test](2026-12-23e.jpg)
+![Graph of measurement results](2026-12-23f.png)
+
 ## 2026-December-22
 My grandpa once told me stories about his (childhood) Christmas tree, decorated with lit candles on Christmas Eve.  He grew up in a wood farmhouse in the country near Mille Lacs lake.  There was no fire department nearby, and his dad stood right next to the tree with a bucket of water while everyone else sang carols!  
 
